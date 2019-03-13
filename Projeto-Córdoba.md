@@ -98,25 +98,24 @@ No monitor serial, observa-se o tempo em que o pino Echo fica em alta (em micros
 ### Conectando ao Córdoba:
 Para conectar esse código ao Córdoba no Excel, os dados mostrados na serial devem ser separados por vírgulas na saída, e como será feito o gráfico do tempo em alta do pino Echo e a distância calculada, somente essas informações serão mantidas no código, o qual ficará da seguinte forma:
  
-
-Figura 14 – Código 3 finalizado
+![Figura 14 - Código 3 finalizado](https://i.imgur.com/bzuFVvX.png)
 
 A separação por vírgula deve ocorrer porque estão sendo analisados mais de um dado, então dessa forma cada informação será mostrada em colunas separadas, o que é necessário para gerar o gráfico.
 Para gerar o gráfico basta seguir o mesmo passo a passo mostrado no primeiro projeto, criar novas colunas com a função =VALOR() e selecionar os dados das colunas originais, então selecionar as novas colunas e com o botão direito selecionar a opção Análise Rápida:
  
-Figura 15 – Gerando gráfico
+![Figura 15 - Gerando gráfico](https://i.imgur.com/3GQCnbN.png)
 
 Então em gráficos -> Mais...
  
-Figura 16 – Gerando gráfico
+![Figura 16 - Gerando gráfico](https://i.imgur.com/fk036nU.png)
 
 Selecionar em gráfico de linhas, a primeira opção:
- 
-Figura 17 – Gerando gráfico
+
+![Figura 17 - Gerando gráfico](https://i.imgur.com/ADYv5Pk.png)
 
 Então o gráfico será gerado. Para configurar os dados desejados, clicar sobre o eixo dos dados com o botão direito -> Selecionar Dados...
- 
-Figura 18 – Configurando gráfico
+
+![Figura 18 - Configurando gráfico](https://i.imgur.com/F1QhuFM.png) 
 
 Em rótulos do eixo horizontal clicar em Editar:
  
