@@ -25,7 +25,7 @@ Na aba Project Córdoba:
 * C- Iniciar Dados / Reproduzir Dados - Inicie a transmissão de dados a partir do seu dispositivo ou arquivo gravado.
 * D- Parar Dados / Pausar Dados - Para a transmissão de dados do seu dispositivo ou arquivo gravado.
 * E- Gravar dados - Grave seus dados em um arquivo para que você possa reproduzi-lo em outro momento.
-*F- Parar Gravação - Para a gravação de dados e, em seguida, solicita que você salve o arquivo como um arquivo CSV.
+* F- Parar Gravação - Para a gravação de dados e, em seguida, solicita que você salve o arquivo como um arquivo CSV.
 * G- Capturar Visualização - Faz uma captura de tela da janela e planilha atual do Excel para um PNG.
 * H- Avançado - contém configurações e ferramentas para usuários avançados. A funcionalidade em Avançado não é suportada.
 * I- Ajuda - Mostra este conteúdo e diálogo de ajuda.
