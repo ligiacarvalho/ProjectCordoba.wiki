@@ -119,18 +119,20 @@ Então o gráfico será gerado. Para configurar os dados desejados, clicar sobre
 
 Em rótulos do eixo horizontal clicar em Editar:
  
-Figura 19 – Configurando gráfico
+
+![Figura 19 - Configurando gráfico](https://i.imgur.com/zm0YjX5.png)
 
 E selecionar o intervalo de dados a ser representado nesse eixo:
  
-Figura 20 – Configurando gráfico
+![Figura 20 - Configurando gráfico](https://i.imgur.com/vtsrzjz.png)
 
 Para configurar o eixo vertical, deixar selecionada somente a série de dados desejada, no caso a Série 2:
  
-Figura 21 – Configurando gráfico
+![Figura 21 - Configurando gráfico](https://i.imgur.com/HmC9GLy.png)
 
 Então o gráfico já está pronto mostrando os valores medidos em tempo real:
- 
-Figura 22 – Gráfico pronto
+
+![Figura 22 - Gráfico pronto](https://i.imgur.com/gQVgQvD.png)
+
 
 
